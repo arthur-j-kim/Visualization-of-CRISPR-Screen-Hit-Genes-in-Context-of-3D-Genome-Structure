@@ -1,13 +1,13 @@
 # Visualization-of-CRISPR-Screen-Hit-Genes-in-Context-of-3D-Genome-Structure
 
-Project Overview:
+## Project Overview:
 - Visualize the distribution of CRISPR screen hits in the context of a 3D genome structure (running as an interactive 3D plot in browser)
 
 - Use saved genome coordinate list from PASTIS output
 - Convert CRISPR screened gene (Ensemble ID/symbol) -> chromosomal position (chromosome and TSS coordinate) -> bead number (row in PASTIS coordinate array) -> 3D plot coordinates (x, y, z)
 
 
-Required tools, libraries, and dependencies: (versions compatible with PASTIS)
+## Required tools, libraries, and dependencies: (versions compatible with PASTIS)
 - Windows operating system (Microsoft C++ build tools, "Desktop development with C++")
 
 - python          (version 3.11.9)
@@ -32,7 +32,7 @@ Required tools, libraries, and dependencies: (versions compatible with PASTIS)
 
 
 
-Required data components:
+## Required data components:
 - Hi-C contact matrix       (program is compatible with .mcool files)
     - Provides contact counts to be turned into 3D coordinates
 - CRISPR screen dataset     (program is compatible with .xlsx files)
@@ -42,14 +42,14 @@ Required data components:
 
 
 
-Project data components: (example files/datasets used in this project)
+## Project data components: (example files/datasets used in this project)
 - Hi-C contact matrix       (file name: WTCI.10kb.mcool)
 - CRISPR screen dataset     (file name: NIHMS2124740-supplement-3.xlsx)
 - Refseq data               (file name: MANE.GRCh38.v1.5.summary.txt)
 
 
 
-Setup and usage guide:
+## Setup and usage guide:
  1. It is best to first set up a virtual environment for your project to install all dependencies of specific versions.
  2. Install all tools, datasets, and dependencies (use this README's required dependencies and reference sections to find and download dependencies of specific versions and dataset files from their original sources).
  3. Edit file paths in 3D-visualization.py where necessary.
@@ -58,7 +58,7 @@ Setup and usage guide:
 
 
 
-References:
+## References:
 [1] J. Sun, I. S. Atiş, S. L. L. Empke, M. K. Khokha, and D. K. Breslow, "A microscopy-based CRISPR screening platform enables organellar functional genomics and illuminates ciliary biology," Dev. Cell, vol. 61, no. 3, pp. 687–705.e9, 2025, doi: 10.1016/j.devcel.2025.10.015. Table S1, "CRISPR screen results, related to Figures 1–4" (NIHMS2124740-supplement-3.xlsx). [Online]. Available: https://pmc.ncbi.nlm.nih.gov/articles/PMC12662653/
 
 [2] H. Lee, I.-M. Gkotinakou, M. S. Lawrence, and I. Sanidas, "RB is a cell cycle-regulated repressor of cohesin-dependent loop formation," BioStudies, EMBL-EBI, accession S-BSST1221, Nov. 1, 2023. File: WTCI.10kb.mcool (1.50 GB). License: CC0. [Online]. Available: https://www.ebi.ac.uk/biostudies/studies/S-BSST1221. Accessed: Nov. 18, 2026.
@@ -73,7 +73,11 @@ References:
 
 [7] A. G. Cauer, G. Yardimci, J.-P. Vert, N. Varoquaux, and W. S. Noble, "Inferring diploid 3D chromatin structures from Hi-C data," WABI 2019, LIPIcs vol. 143, pp. 11:1–11:13.
 
-- PASTIS CITATION:
+[8] O. Shalem, N. E. Sanjana, and F. Zhang, "High-throughput functional genomics using CRISPR–Cas9," Nat. Rev. Genet., vol. 16, no. 5, pp. 299–311, May 2015, doi: 10.1038/nrg3899.
+
+[9] B. R. Lajoie, J. Dekker, and N. Kaplan, "The Hitchhiker's guide to Hi-C analysis: Practical guidelines," Methods, vol. 72, pp. 65–75, Jan. 2015, doi: 10.1016/j.ymeth.2014.10.031.
+
+### PASTIS CITATION:
 @InProceedings{cauer:inferring,
   author =  {A. G. Cauer and G. Yardimci and J.-P. Vert and N. Varoquaux and W. S. Noble},
   title = {Inferring Diploid {3D} Chromatin Structures from {Hi-C} Data},
@@ -108,11 +112,11 @@ References:
 
 
 
-Licenses and disclaimers:
+## Licenses and disclaimers:
 - Hi-C data [2]: Obtained from EMBL-EBI BioStudies (S-BSST1221), released by depositors under CC0 1.0 (public domain dedication).
 - MANE [3], [4]: MANE is a joint NCBI/EMBL-EBI public annotation release.
 
-- PASTIS BSD license:
+### PASTIS BSD license:
     - Copyright (c) 2014 the Pastis authors.
     - All rights reserved.
 
